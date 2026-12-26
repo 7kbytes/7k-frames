@@ -2,6 +2,6 @@
 
 Characters, fights, powers and cartoons by 7K Frames.
 
-https://7kbytes.github.io/7k-frames/
+https://7k-frames.vercel.app/
 
 All rights reserved. Third-party credits are listed on the site.
